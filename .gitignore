@@ -1,0 +1,7 @@
+.DS_Store
+# build outputs (see README)
+PipesPreview
+Pipes 2026.saver/Contents/MacOS/
+Pipes 2026.saver/Contents/_CodeSignature/
+icon/render
+icon/Pipes.iconset/

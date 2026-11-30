@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="screen"><rect x="178" y="198" width="668" height="474" rx="12"/></clipPath>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14161a"/><stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <!-- cylinder shading: H = horizontal pipe, V = vertical pipe -->
+    <linearGradient id="yH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a7400"/><stop offset=".3" stop-color="#fff3a8"/><stop offset=".55" stop-color="#f5c400"/><stop offset="1" stop-color="#7a5a00"/></linearGradient>
+    <linearGradient id="yV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a7400"/><stop offset=".3" stop-color="#fff3a8"/><stop offset=".55" stop-color="#f5c400"/><stop offset="1" stop-color="#7a5a00"/></linearGradient>
+    <radialGradient id="yS" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#fff6c0"/><stop offset=".4" stop-color="#f5c400"/><stop offset="1" stop-color="#6e5000"/></radialGradient>
+    <linearGradient id="gH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5e14"/><stop offset=".3" stop-color="#bff2a4"/><stop offset=".55" stop-color="#43b02c"/><stop offset="1" stop-color="#174a0f"/></linearGradient>
+    <linearGradient id="gV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f5e14"/><stop offset=".3" stop-color="#bff2a4"/><stop offset=".55" stop-color="#43b02c"/><stop offset="1" stop-color="#174a0f"/></linearGradient>
+    <radialGradient id="gS" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#d4f7c0"/><stop offset=".4" stop-color="#43b02c"/><stop offset="1" stop-color="#123d0b"/></radialGradient>
+    <linearGradient id="bH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a347a"/><stop offset=".3" stop-color="#b3ccff"/><stop offset=".55" stop-color="#3c72dc"/><stop offset="1" stop-color="#132a62"/></linearGradient>
+    <linearGradient id="bV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a347a"/><stop offset=".3" stop-color="#b3ccff"/><stop offset=".55" stop-color="#3c72dc"/><stop offset="1" stop-color="#132a62"/></linearGradient>
+    <radialGradient id="bS" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#cfdcff"/><stop offset=".4" stop-color="#3c72dc"/><stop offset="1" stop-color="#0f2250"/></radialGradient>
+  </defs>
+
+  <!-- stand -->
+  <polygon points="300,720 724,720 806,868 218,868" fill="#d4d7db" stroke="#000" stroke-width="40" stroke-linejoin="round"/>
+
+  <!-- monitor -->
+  <rect x="110" y="130" width="804" height="610" rx="72" fill="#000"/>
+  <rect x="150" y="170" width="724" height="530" rx="36" fill="#d4d7db"/>
+  <rect x="178" y="198" width="668" height="474" rx="12" fill="url(#screenBg)"/>
+
+  <g clip-path="url(#screen)">
+    <!-- blue: in from the right, turns down, ends in a cap -->
+    <rect x="760" y="230" width="140" height="40" fill="url(#bH)"/>
+    <rect x="740" y="250" width="40" height="190" fill="url(#bV)"/>
+    <circle cx="760" cy="250" r="30" fill="url(#bS)"/>
+    <circle cx="760" cy="440" r="30" fill="url(#bS)"/>
+    <!-- yellow: in from the left, steps down, out the right -->
+    <rect x="150" y="310" width="370" height="40" fill="url(#yH)"/>
+    <rect x="500" y="330" width="40" height="230" fill="url(#yV)"/>
+    <rect x="520" y="540" width="380" height="40" fill="url(#yH)"/>
+    <circle cx="520" cy="330" r="30" fill="url(#yS)"/>
+    <circle cx="520" cy="560" r="30" fill="url(#yS)"/>
+    <!-- green: up from the bottom, right, out the top -->
+    <rect x="270" y="450" width="40" height="270" fill="url(#gV)"/>
+    <rect x="290" y="430" width="370" height="40" fill="url(#gH)"/>
+    <rect x="640" y="150" width="40" height="300" fill="url(#gV)"/>
+    <circle cx="290" cy="450" r="30" fill="url(#gS)"/>
+    <circle cx="660" cy="450" r="30" fill="url(#gS)"/>
+  </g>
+</svg>
