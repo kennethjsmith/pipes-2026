@@ -4,7 +4,12 @@ A modern take on the classic 3D Pipes screensaver for macOS, built with SceneKit
 heads with real lights, slow hue drift, clear-coat materials, bloom, depth of field and an orbiting camera.
 Also here: the pipes icon and the Dock "Screen Saver" button that starts the screensaver.
 
-![snapshot](snaps/snap1.png)
+![Pipes 2026 running](snaps/snap1.png)
+
+<p>
+  <img src="snaps/snap0.png" alt="Early in a run: the first few pipes" width="49%">
+  <img src="snaps/snap2.png" alt="Later in a run: a dense tangle of pipes" width="49%">
+</p>
 
 ## What's here
 | Path | What it is |
@@ -14,9 +19,6 @@ Also here: the pipes icon and the Dock "Screen Saver" button that starts the scr
 | `main.swift` | `PipesPreview`, a windowed preview. `--snap <dir> <secs...>` saves snapshots, like the ones in `snaps/` |
 | `icon/` | The pipes icon: `icon.svg` source, the `render` tool, and the finished `Pipes.icns` |
 | `dock-app/` | The two files inside `~/Applications/Screen Saver.app`, the Dock button |
-
-Design notes: keep the classic Pipes look, with a bit of 2026 polish but nothing over the top. Watch that pipe
-layouts (in the icon especially) never form a swastika shape. That happened once.
 
 ## Build and install the screensaver
 Needs macOS and the Xcode command line tools (`xcode-select --install`) for `swiftc`.
